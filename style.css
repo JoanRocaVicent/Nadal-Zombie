@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Wet+Paint&display=swap'); /*Importar el font que utilitza la capçalera*/
+* { /* Resetejem els valors per defecte de css i convertim la pagina a border box*/
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style-position: inside;
+}
+html { /*Fem que el moviment entre parts de la pagina sigui mes suau i que es tingui en compte el header */
+    scroll-behavior: smooth;
+    scroll-padding: 215px;
+}
+a { /*Desactivem la decoracio dels enllaços i fem que siguin blancs */
+    text-decoration: none;
+    color:white;
+}
+p { /*Canviem la mida dels paragrafs a 18px*/
+    font-size: 18px;
+}
+h1 { /*Canviem la mida del titol a 75px*/
+    font-size: 75px;
+}
+.brand { /* establim el font de el titol i el subtitol de la pagina els marges i el radi perque la seva caixa sigui redondejada*/
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-family: "Rubik Wet Paint", system-ui;
+    transition:color 1s;
+}
+.brand:hover { /*Quan el ratoli passi per sobre de el titol o subtitol aquests canvien a color verd*/
+    color: green;
+}
+.site-header { /*Establim que el encapçalament de la pagina sigui sticky tingui un marge de 10px tingui un bons degradat i tingui costats redondejats*/
+    position: sticky;
+    top: 10px;
+    background: linear-gradient(to bottom, #ff0000, #8b0000);
+    border-radius: 10px;
+}
+body{ /*Establim una amplada maxima per body un marge canviem el fons de la pagina i fem que no es repeteixi si no que s'estiri per cobrir la pagina*/
+    max-width: 1100px;
+    margin: 0 auto;
+    background-image: url("img/Background.png");
+    background-repeat: repeat;
+    background-attachment: inherit;
+    background-size: cover;
+}
+.main-nav{ /*Fem que els elements de la barra de busqueda estiguin en linia tinguin separacio entre ells i que els seus costats siguin redondejats*/
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 10px;
+}
+.main-nav ul{ /*Resetejem l'estil de la llista de navegacio i li posem un marge de 20px abaix */
+    list-style: none;
+    margin-bottom: 20px;
+}
+.main-nav li{ /*Canviem el color de fons dels botons de el menu de navegacio els i donem un marge de color una separacio costats redondejats i que apareguin en linia*/
+    background-color: red;
+    border:2px solid darkred;
+    padding: 8px 16px;
+    border-radius: 10px;
+    margin-left: 10px;
+    display:inline-block;
+    transition:background-color 1s, border 1s;
+}
+.main-nav li:hover{ /*Fem que quan es passi per sobre de les opcions del menu canvin a color verd i verd fosc*/
+    background-color: green;
+    border: 2px solid darkgreen;
+}
+#introduccio, #missio, #inventari, #mapa, #cronologia,#pistes,#faq,#credits, .sidebar, .site-footer{ /*fem que les classes (que no tenen taules) tinguin una allargada maxima un fons degradat i costats redondejats amb una marc de 2px*/
+    margin-top:10px;
+    max-width: 500px;
+    background: linear-gradient(to bottom, #E6D7B8, #B5A382);
+    border: 2px solid #8E7A58;
+    border-radius: 10px;
+}
+#personatges, #taula-risc{ /*lo mateix que el de dalt pero adaptat a les classes que tenen taules */
+    margin-top:10px;
+    background: linear-gradient(to bottom, #E6D7B8, #B5A382);
+    border: 2px solid #8E7A58;
+    border-radius: 10px;
+}
+#personatges table { /*Establin els marges de la taula de personatges */
+    margin:10px;
+}
+#introduccio p, #missio *:not(em,strong), #inventari *:not(em,strong), #persontages *:not(em,strong), #mapa *:not(em,strong,mark), #cronologia *:not(em,strong),#pistes *:not(em,strong),#faq *:not(em,strong) ,#credits *:not(em,strong), .sidebar *:not(em,strong),#taula-risc *:not(em,strong){ /*Establim un marge entre elements a tot el que esta dins les classes llistades menys les etiquetes "em" i "strong"*/
+    margin: 10px;
+}
+
+#personatges p{ /*Establim un marge per al paragraf dins de la classe personatges*/
+    margin-left: 20px;
+}
+h2 { /*Fem que els titols h2 es vegin en linia que tingui padding i marges amb costats redondejats i un fons degradat */
+    display: inline-block;
+    padding: 8px 16px;
+    margin-top: 10px;
+    margin-left: 5px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background: linear-gradient(to bottom, #ff0000, #8b0000);
+}
+h3 { /*El mateix pero amb titols h3*/
+    background: linear-gradient(to bottom, #ff0000, #8b0000);
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#mapa img{ /*Establim la mida de la imatge del mapa */
+    width:400px;
+    height:300px;
+}
+#taula-risc table{ /*Fem que la taula de taula risc occupi un 98% de l'espai (laltre 2% es marges) */
+    border-collapse: collapse;
+    width:98%;
+}
+#taula-risc th:nth-child(odd){ /* Fem que els headers de taula inparrells siguin un color gris*/
+    background-color:rgb(90, 90, 90);
+}
+#taula-risc td:nth-child(odd){ /*fem que les files de taula imparells siguin de color gris*/
+    background-color: rgb(90, 90, 90);
+}
+#taula-risc th, td { /*Fem que les caselles i headers de la taula occupin un 20% de l'amplada de la taula amb text aliniat al centre amb borders de 1px i mida de lletra 20 */
+    width: 20%;
+    border:1px solid;
+    text-align: center;
+    font-size: 20px;
+}
+#personatges table{ /*Fem que la taula a la classe persontages occupi un 98% de la taula (l'altre 2% son marges) */
+    border-collapse: collapse;
+    width:98%;
+}
+#personatges thead { /*Fem que la mida de lletra de la capçalera de la taula persontages sigui 20 */
+    font-size: 20px;
+}
+
+#personatges td:nth-child(odd) /*fem que la taula personatges les caselles imparells siguin de color gris */
+{
+    background-color: rgb(90, 90, 90);
+}
